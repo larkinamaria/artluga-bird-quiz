@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#12392b">
+  <meta name="description" content="Семь вопросов о тебе — и знакомство с одной из птиц заповедной России. Интерактив АртЛуги.">
+  <meta property="og:title" content="Какая ты птица? — АртЛуга">
+  <meta property="og:description" content="Найди свою птицу среди обитателей заповедной России.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://larkinamaria.github.io/artluga-bird-quiz/assets/marsh.jpg">
+  <title>Какая ты птица? — АртЛуга</title>
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./data.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <main id="app" class="app">
+    <header class="brand">
+      <a class="brandword" href="./" aria-label="АртЛуга, начало теста">АРТЛУГА<span></span></a>
+      <div class="anniversary">110 лет заповедной<br>системы России</div>
+    </header>
+    <section id="home" class="home view">
+      <div class="hero-visual" role="img" aria-label="Журавль над туманной поймой на рассвете"></div>
+      <div class="hero-copy">
+        <p class="eyebrow">Знакомство с живой природой</p>
+        <h1>Какая ты<br><em>птица?</em></h1>
+        <p class="intro">У каждой птицы свой способ чувствовать мир. Ответь на семь вопросов и узнай, какая птица заповедной России ближе тебе по духу.</p>
+        <button class="primary" id="start">Узнать свою птицу</button>
+        <p class="subtle timing">7 вопросов · около минуты</p>
+      </div>
+    </section>
+    <section id="quiz" class="quiz view" hidden aria-labelledby="question">
+      <div class="quiz-art" aria-hidden="true"></div>
+      <div class="quiz-body">
+        <div class="q-top">
+          <button class="text-btn" id="back">Назад</button>
+          <span id="count" class="counter">1 из 7</span>
+        </div>
+        <div class="track" id="progress" role="progressbar" aria-label="Ход теста" aria-valuemin="0" aria-valuemax="7" aria-valuenow="1"><div id="bar"></div></div>
+        <h2 id="question" tabindex="-1"></h2>
+        <div class="answers" id="answers" role="group" aria-label="Варианты ответа"></div>
+        <p class="hint">Выбирай то, что откликается в этот момент.</p>
+      </div>
+    </section>
+    <section id="result" class="result view" hidden aria-labelledby="bird-name">
+      <div class="result-hero">
+        <div class="result-photowrap">
+          <img id="bird-image" alt="" width="960" height="640">
+          <span class="photo-label" id="photo-caption"></span>
+        </div>
+        <div class="result-identity">
+          <p class="eyebrow" id="result-label">Твоя птица</p>
+          <h2 id="bird-name" tabindex="-1"></h2>
+          <p id="latin" class="latin"></p>
+          <p id="archetype" class="archetype"></p>
+          <div class="traits" id="traits"></div>
+        </div>
+      </div>
+      <div class="result-content">
+        <section class="human">
+          <h3>Что это значит?</h3>
+          <p id="human"></p>
+          <blockquote id="motto"></blockquote>
+          <p class="subtle disclaimer">Это творческая метафора, а не психологическая диагностика.</p>
+        </section>
+        <section class="about">
+          <h3>Познакомься с птицей</h3>
+          <p id="about"></p>
+          <div id="facts" class="facts"></div>
+        </section>
+        <section class="where">
+          <div class="where-label"><span class="pin"></span> Заповедная Россия</div>
+          <p id="reserve"></p>
+          <div id="local" class="local" hidden>
+            <div class="where-label"><span class="pin local-pin"></span> Есть в Артёмовских лугах</div>
+            <p id="local-note"></p>
+          </div>
+        </section>
+        <details class="sources" id="sources"><summary>Источники и автор фотографии</summary><ul id="source-list"></ul><p class="subtle" id="photo-credit"></p></details>
+        <div class="actions">
+          <button class="primary" id="share">Поделиться результатом</button>
+          <button class="secondary" id="restart">Пройти ещё раз</button>
+          <p class="status" id="share-status" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+    <footer class="footer"><span>АртЛуга · 11 января 2027</span><span>Береги живое</span></footer>
+  </main>
+</body>
+</html>
