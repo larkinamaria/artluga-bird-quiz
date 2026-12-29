@@ -10,9 +10,9 @@
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://larkinamaria.github.io/artluga-bird-quiz/assets/marsh.jpg">
   <title>Какая ты птица? — АртЛуга</title>
-  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./style.css?v=3">
   <script defer src="./data.js"></script>
-  <script defer src="./app.js"></script>
+  <script defer src="./app.js?v=3"></script>
 </head>
 <body>
   <main id="app" class="app">
@@ -79,7 +79,9 @@
         </section>
         <details class="sources" id="sources"><summary>Источники и автор фотографии</summary><ul id="source-list"></ul><p class="subtle" id="photo-credit"></p></details>
         <div class="actions">
-          <button class="primary" id="share">Поделиться результатом</button>
+          <button class="primary" id="share">Поделиться ссылкой</button>
+          <a class="secondary download-card" id="download-card" download>Скачать карточку результата</a>
+          <p class="card-hint">Вертикальная карточка для соцсетей с QR-кодом АртЛуги во ВКонтакте.</p>
           <button class="secondary" id="restart">Пройти ещё раз</button>
           <p class="status" id="share-status" role="status" aria-live="polite"></p>
         </div>

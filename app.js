@@ -63,6 +63,8 @@ function renderResult(id){
  $('source-list').replaceChildren(...b.sources.map(([label,url])=>{const li=document.createElement('li');li.append(link(label,url));return li}));
  const fileURL='https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(photo.file.replaceAll(' ','_'));
  $('photo-credit').replaceChildren(document.createTextNode('Фото вида, не обязательно сделанное на Артёмовских лугах: '),link(photo.author+' / Wikimedia Commons',fileURL),document.createTextNode(' · '),link(photo.license,photo.lic),document.createTextNode('. Изображение уменьшено по размеру.'));
+ $('download-card').href='./assets/cards/'+id+'.jpg';
+ $('download-card').download='ArtLuga-'+id+'.jpg';
  $('sources').open=false;$('share-status').textContent='';
 }
 async function share(){

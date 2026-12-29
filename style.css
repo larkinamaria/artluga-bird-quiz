@@ -89,3 +89,5 @@ h1 em{color:#eacc97;font-weight:400}
 }
 @media(max-width:345px){.hero-copy,.quiz-body,.result-content{padding-left:16px;padding-right:16px}.facts{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+.download-card{display:flex;align-items:center;justify-content:center;min-height:54px}.result-content .card-hint{margin:0 6px 6px;color:#586e60;font-size:12px;line-height:1.45;text-align:center}
